@@ -6,6 +6,7 @@ This repository contains the official Milestone 2 submission for the MotorPH Emp
 
 **✅ Feature Implementation & Requirements Checklist**
 Feature 2: Employee Record Management
+
 [x] Data Loading: Successfully loads employee data from MotorPH_Employee_Details.csv.
 
 [x] Data Parsing: Handles complex CSV structures, including safely parsing addresses with internal commas using quote-wrapping algorithms.
@@ -30,6 +31,7 @@ Feature 4: Update and Delete Records
 
 [x] Input Validation: Strictly prevents saving or updating if any required field is missing or contains invalid input.
 
+
 **🏆 Alignment with Official MS2 Rubric**
 Functional Suitability: All required features integrate smoothly as a single system. Data consistency is maintained between the GUI memory and the physical CSV file via DataStore.java.
 
@@ -39,6 +41,7 @@ Modularity, Design, and Syntax: Demonstrates strict Separation of Concerns. Reco
 
 Maintainability: The app avoids unnecessary repetition and is architected for future extension.
 
+
 **🧪 Testing Guide for Mentors**
 To evaluate this application locally:
 
@@ -47,6 +50,7 @@ Clone the repository and open the project in Apache NetBeans.
 Note that the necessary .csv data files are correctly located in the project root directory.
 
 Click Run.
+
 
 Test 1: HR Record Management (Feature 4 CRUD)
 Login: hr_staff / 12345
