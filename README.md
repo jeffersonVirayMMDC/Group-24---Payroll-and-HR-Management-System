@@ -1,10 +1,10 @@
-Here is the finalized README.md content, formatted perfectly for your GitHub repository. You can simply copy this entire block and paste it into your README.md file.
+**Group 24 - MotorPH Employee Application**
 
-Group 24 - MotorPH Employee Application
 Project Overview
+
 This repository contains the official Milestone 2 submission for the MotorPH Employee Application. This final consolidated version successfully implements Features 2, 3, and 4, ensuring that all modules function cohesively as one complete system with strict adherence to Object-Oriented Programming (OOP) principles and the CAMU grading rubric.
 
-✅ Feature Implementation & Requirements Checklist
+**✅ Feature Implementation & Requirements Checklist**
 Feature 2: Employee Record Management
 [x] Data Loading: Successfully loads employee data from MotorPH_Employee_Details.csv.
 
@@ -30,7 +30,7 @@ Feature 4: Update and Delete Records
 
 [x] Input Validation: Strictly prevents saving or updating if any required field is missing or contains invalid input.
 
-🏆 Alignment with Official MS2 Rubric (Advanced Tier)
+**🏆 Alignment with Official MS2 Rubric**
 Functional Suitability: All required features integrate smoothly as a single system. Data consistency is maintained between the GUI memory and the physical CSV file via DataStore.java.
 
 Usability: The interface is built using a custom factory class (UIComponents.java), ensuring intuitive, consistent UI behavior across all modules.
@@ -39,7 +39,7 @@ Modularity, Design, and Syntax: Demonstrates strict Separation of Concerns. Reco
 
 Maintainability: The app avoids unnecessary repetition and is architected for future extension.
 
-🧪 Testing Guide for Mentors
+**🧪 Testing Guide for Mentors**
 To evaluate this application locally:
 
 Clone the repository and open the project in Apache NetBeans.
@@ -65,6 +65,7 @@ Test Computation: Click "Compute Company Payroll".
 Verification: The system will dynamically pull the latest data arrays, execute the batch math logic via PayrollService, and output a formatted company payslip. Check Payroll_Summary.csv in the root folder to verify successful batch saving.
 
 Group Members & Contributions
+
 France Arielle Plandaño (lr.faplandano@mmdc.mcl.edu.ph)
 
 Jefferson Viray (lr.jviray@mmdc.mcl.edu.ph)
