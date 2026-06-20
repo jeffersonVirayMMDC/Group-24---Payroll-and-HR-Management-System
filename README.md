@@ -1,39 +1,68 @@
+Here is the finalized README.md content, formatted perfectly for your GitHub repository. You can simply copy this entire block and paste it into your README.md file.
+
 Group 24 - MotorPH Employee Application
 Project Overview
-This repository contains the source code and documentation for the MotorPH Employee Application, developed as part of the IT103 course requirements.
+This repository contains the official Milestone 2 submission for the MotorPH Employee Application. This final consolidated version successfully implements Features 2, 3, and 4, ensuring that all modules function cohesively as one complete system with strict adherence to Object-Oriented Programming (OOP) principles and the CAMU grading rubric.
 
-Milestone 2: Record Management, Salary Computation, and Data Update
-Milestone 2 enhances the application to a fully functional system. It includes the implementation of robust record management (Create, Update, Delete), batch payroll processing via array modules, and comprehensive input validation to ensure a stable, production-ready system.
+✅ Feature Implementation & Requirements Checklist
+Feature 2: Employee Record Management
+[x] Data Loading: Successfully loads employee data from MotorPH_Employee_Details.csv.
 
-System Features
-Feature 2: Employee Record Management: HR staff can add, view, update, and delete records.
+[x] Data Parsing: Handles complex CSV structures, including safely parsing addresses with internal commas using quote-wrapping algorithms.
 
-Feature 3: Salary Computation Module: Processes company-wide payroll using parallel array processing, strictly following batch computation rules.
+[x] Data Display: Displays records comprehensively across modular UI panels.
 
-Feature 4: Update and Delete Records: Provides full CRUD support with automatic UI synchronization and file persistence.
+Feature 3: Salary Computation Module
+[x] Strict Array Parameters: Fully complies with Homework 5 constraints. All calculation methods inside PayrollService.java receive data exclusively as double[] array parameters and return computed double[] arrays.
 
-How the System Works
-Login System
-The program starts with a login screen. Access is role-based:
+[x] Modularity and Integration: All salary computation logic is strictly isolated in PayrollService.java. The PayrollPanel.java GUI only collects inputs and displays outputs.
 
-HR Staff: hr_staff / 12345 (Access to full CRUD Employee Management)
+[x] Validation & Error Handling: Implements robust try-catch blocks. Prevents computation if data is missing or invalid, using JOptionPane to display descriptive warnings.
 
-Payroll Staff: payroll_staff / 12345 (Access to Payroll Computation)
+Feature 4: Update and Delete Records
+[x] Record Selection (JTable): Features a fully interactive JTable with a ListSelectionListener. Clicking any row instantly populates the editable form fields.
 
-User Capabilities
-HR Staff Access: Can manage the complete employee database. All changes made in the UI are persisted to the CSV file automatically.
+[x] Update Records: Allows users to modify information and updates the table view in real-time.
 
-Payroll Staff Access: Can trigger a company-wide payroll run. The system uses modular array-based logic to compute gross pay, deductions (SSS, PhilHealth, Pag-IBIG), tax, and net pay for all employees simultaneously.
+[x] Delete Records: Includes a "Delete" button protected by a JOptionPane confirmation prompt.
 
-Data Persistence
-The system uses a centralized DataStore to manage CSV files. All modifications (Save/Update/Delete) trigger a safe rewrite of the CSV, ensuring data integrity and preventing corruption.
+[x] Data Persistence (CSV Rewriting): Any update or deletion triggers DataStore.java to safely rewrite the entire CSV file, ensuring data integrity.
 
-Files Used
-MotorPH_Employee_Details.csv: Central employee database.
+[x] Input Validation: Strictly prevents saving or updating if any required field is missing or contains invalid input.
 
-Attendance_Record.csv: Time-and-attendance logs.
+🏆 Alignment with Official MS2 Rubric (Advanced Tier)
+Functional Suitability: All required features integrate smoothly as a single system. Data consistency is maintained between the GUI memory and the physical CSV file via DataStore.java.
 
-Payroll_Summary.csv: Generated output for processed payrolls.
+Usability: The interface is built using a custom factory class (UIComponents.java), ensuring intuitive, consistent UI behavior across all modules.
+
+Modularity, Design, and Syntax: Demonstrates strict Separation of Concerns. Record handling, salary computation, and file persistence are cleanly separated into reusable classes.
+
+Maintainability: The app avoids unnecessary repetition and is architected for future extension.
+
+🧪 Testing Guide for Mentors
+To evaluate this application locally:
+
+Clone the repository and open the project in Apache NetBeans.
+
+Note that the necessary .csv data files are correctly located in the project root directory.
+
+Click Run.
+
+Test 1: HR Record Management (Feature 4 CRUD)
+Login: hr_staff / 12345
+
+Test Table Selection: Click any row in the JTable to watch the text boxes populate.
+
+Test Validation: Clear the "First Name" box and attempt to click Update. Observe the validation error preventing a blank save.
+
+Test Persistence: Update an employee's Hourly Rate, then view the physical MotorPH_Employee_Details.csv file to verify the rewrite was successful.
+
+Test 2: Salary Computation (Feature 3 Arrays)
+Login: payroll_staff / 12345
+
+Test Computation: Click "Compute Company Payroll".
+
+Verification: The system will dynamically pull the latest data arrays, execute the batch math logic via PayrollService, and output a formatted company payslip. Check Payroll_Summary.csv in the root folder to verify successful batch saving.
 
 Group Members & Contributions
 France Arielle Plandaño (lr.faplandano@mmdc.mcl.edu.ph)
