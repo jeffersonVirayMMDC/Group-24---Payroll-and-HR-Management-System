@@ -4,6 +4,8 @@ Project Overview
 
 This repository contains the official Milestone 2 submission for the MotorPH Employee Application. This final consolidated version successfully implements Features 2, 3, and 4, ensuring that all modules function cohesively as one complete system with strict adherence to Object-Oriented Programming (OOP) principles and the CAMU grading rubric.
 
+
+
 **✅ Feature Implementation & Requirements Checklist**
 Feature 2: Employee Record Management
 
@@ -32,6 +34,7 @@ Feature 4: Update and Delete Records
 [x] Input Validation: Strictly prevents saving or updating if any required field is missing or contains invalid input.
 
 
+
 **🏆 Alignment with Official MS2 Rubric**
 Functional Suitability: All required features integrate smoothly as a single system. Data consistency is maintained between the GUI memory and the physical CSV file via DataStore.java.
 
@@ -40,6 +43,7 @@ Usability: The interface is built using a custom factory class (UIComponents.jav
 Modularity, Design, and Syntax: Demonstrates strict Separation of Concerns. Record handling, salary computation, and file persistence are cleanly separated into reusable classes.
 
 Maintainability: The app avoids unnecessary repetition and is architected for future extension.
+
 
 
 **🧪 Testing Guide for Mentors**
